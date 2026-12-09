@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **项目已演进至新一代全量开源版 [Hanhan758/talosbrain](https://github.com/Hanhan758/talosbrain)（v1.2.0）**  
+> 本仓库为早期探索存档（已停止维护）。如需最新 Obsidian 驾驶舱插件、8 大标准目录、本地 MCP 与跨 AI 协作协议，请前往 **[TalosBrain](https://github.com/Hanhan758/talosbrain)**（macOS / Windows / Linux 一行命令安装）。
+
 <div align="center">
 
 # TALOS Dashboard
